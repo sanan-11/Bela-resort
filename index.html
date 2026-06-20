@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bela Resorts | Luxury Riverside Mountain Retreat in Kaghan Valley, Naran</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Experience award-winning luxury at Bela Resorts. A premium riverside mountain retreat located along the Kunhar River in Kaghan Valley, Naran, Pakistan. Mountain luxury, adventure, and riverside tranquility await.">
+  <meta name="keywords" content="Bela Resorts, Naran, Kaghan Valley, luxury resort Pakistan, riverside hotel Naran, Kunhar River, Lake Saif-ul-Malook, Babusar Top, mountain retreat Pakistan">
+  <meta name="author" content="Bela Resorts">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.facebook.com/belaresorts/">
+  <meta property="og:title" content="Bela Resorts | Luxury Riverside Mountain Retreat in Kaghan Valley, Naran">
+  <meta property="og:description" content="Escape to the heart of Kaghan Valley. Experience luxury riverside stays, private beach areas, and premium mountain adventure at Bela Resorts.">
+  <meta property="og:image" content="./assets/images/resort_sunset.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Bela Resorts | Luxury Riverside Mountain Retreat in Naran">
+  <meta property="twitter:description" content="Discover riverside tranquility and mountain adventure in Naran, Pakistan. Book your luxury retreat today.">
+  <meta property="twitter:image" content="/assets/images/resort_sunset.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏔️</text></svg>">
+
+  <!-- CSS Link (Vite will compile) -->
+  <script type="module" crossorigin src="./assets/index-t81p-167.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DSZmjqjx.css">
+</head>
+<body class="light selection:bg-luxury-gold selection:text-luxury-bgDark">
+
+  <!-- Custom Luxury Custom Cursor (Desktop Only) -->
+  <div class="custom-cursor text-luxury-gold dark:text-luxury-gold" id="js-cursor"></div>
+  <div class="custom-cursor-outline text-luxury-forest dark:text-luxury-gold" id="js-cursor-outline"></div>
+
+  <!-- Audio Element for Riverside Soundscape -->
+  <audio id="river-audio" loop preload="auto">
+    <source src="https://assets.mixkit.co/active_storage/sfx/2568/2568-84.wav" type="audio/wav">
+  </audio>
+
+  <!-- Ambient Audio Floating Toggle -->
+  <button id="audio-toggle" aria-label="Toggle ambient river sounds" class="fixed bottom-6 right-24 z-50 flex items-center justify-center w-12 h-12 rounded-full border border-luxury-forest/10 bg-white/80 text-luxury-forest shadow-lg backdrop-blur-md transition-all duration-300 hover:scale-110 hover:border-luxury-gold hover:text-luxury-gold dark:border-luxury-gold/20 dark:bg-luxury-bgDark/80 dark:text-luxury-textLight">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+      <!-- Mute state default -->
+      <path id="audio-icon-muted" stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+      <path id="audio-icon-playing" class="hidden" stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072M18.364 5.636a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+    </svg>
+    <span class="absolute bottom-full mb-2 bg-luxury-forest text-white text-[10px] tracking-wider uppercase py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">River Sound</span>
+  </button>
+
+  <!-- Theme Toggle Floating Button -->
+  <button id="theme-toggle" aria-label="Toggle color theme" class="fixed bottom-6 right-8 z-50 flex items-center justify-center w-12 h-12 rounded-full border border-luxury-forest/10 bg-white/80 text-luxury-forest shadow-lg backdrop-blur-md transition-all duration-300 hover:scale-110 hover:border-luxury-gold hover:text-luxury-gold dark:border-luxury-gold/20 dark:bg-luxury-bgDark/80 dark:text-luxury-textLight">
+    <!-- Sun Icon (shown in dark mode) -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 hidden dark:block pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 7a5 5 0 100 10 5 5 0 000-10z" />
+    </svg>
+    <!-- Moon Icon (shown in light mode) -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 block dark:hidden pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+    </svg>
+  </button>
+
+  <!-- Floating Glass Navbar -->
+  <header class="fixed top-0 left-0 right-0 z-40 w-full transition-all duration-500 ease-in-out py-6" id="js-navbar">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center space-x-2 group focus:outline-none" aria-label="Bela Resorts Home">
+        <span class="text-2xl font-serif font-semibold tracking-widest text-white transition-colors duration-300" id="js-logo-main">BELA</span>
+        <span class="text-xs uppercase tracking-[0.25em] text-white/75 font-sans border-l border-white/20 pl-2 transition-colors duration-300" id="js-logo-sub">RESORTS</span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden md:flex items-center space-x-8 lg:space-x-12" aria-label="Main Navigation" id="js-nav-links">
+        <a href="#about" class="text-xs uppercase tracking-widest text-white/80 hover:text-luxury-gold transition-colors font-semibold">Resort</a>
+        <a href="#experiences" class="text-xs uppercase tracking-widest text-white/80 hover:text-luxury-gold transition-colors font-semibold">Experiences</a>
+        <a href="#rooms" class="text-xs uppercase tracking-widest text-white/80 hover:text-luxury-gold transition-colors font-semibold">Rooms</a>
+        <a href="#attractions" class="text-xs uppercase tracking-widest text-white/80 hover:text-luxury-gold transition-colors font-semibold">Attractions</a>
+        <a href="#gallery" class="text-xs uppercase tracking-widest text-white/80 hover:text-luxury-gold transition-colors font-semibold">Gallery</a>
+      </nav>
+
+      <!-- Book Now CTA -->
+      <div class="flex items-center space-x-4">
+        <button id="js-book-trigger" class="relative overflow-hidden border border-white/30 bg-transparent text-white text-xs uppercase tracking-widest px-6 py-3 font-semibold transition-all duration-300 hover:bg-white/10 focus:outline-none focus:ring-1 focus:ring-luxury-gold">
+          Book Your Escape
+        </button>
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" class="md:hidden flex flex-col justify-center items-end space-y-1.5 w-6 h-6 focus:outline-none" aria-label="Open Navigation Menu">
+          <span class="w-6 h-0.5 bg-white transition-all duration-300"></span>
+          <span class="w-4 h-0.5 bg-white transition-all duration-300"></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="fixed inset-0 top-0 left-0 w-full h-screen bg-luxury-bgLight dark:bg-luxury-bgDark z-50 flex flex-col justify-center px-12 transform translate-x-full transition-transform duration-500 ease-in-out md:hidden">
+      <!-- Close Button -->
+      <button id="mobile-menu-close" class="absolute top-8 right-8 text-luxury-forest dark:text-luxury-gold focus:outline-none" aria-label="Close Navigation Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <nav class="flex flex-col space-y-6 text-left" aria-label="Mobile Navigation">
+        <a href="#about" class="text-3xl font-serif text-luxury-forest dark:text-luxury-textLight hover:text-luxury-gold transition-colors">The Resort</a>
+        <a href="#experiences" class="text-3xl font-serif text-luxury-forest dark:text-luxury-textLight hover:text-luxury-gold transition-colors">Curated Experiences</a>
+        <a href="#rooms" class="text-3xl font-serif text-luxury-forest dark:text-luxury-textLight hover:text-luxury-gold transition-colors">Luxury Suites</a>
+        <a href="#attractions" class="text-3xl font-serif text-luxury-forest dark:text-luxury-textLight hover:text-luxury-gold transition-colors">Nearby Attractions</a>
+        <a href="#gallery" class="text-3xl font-serif text-luxury-forest dark:text-luxury-textLight hover:text-luxury-gold transition-colors">Visual Gallery</a>
+        <div class="pt-6 border-t border-luxury-forest/10 dark:border-luxury-gold/10">
+          <p class="text-xs uppercase tracking-widest text-luxury-forest/60 dark:text-luxury-textLight/60 mb-2 font-semibold">Reservations</p>
+          <a href="tel:+923001234567" class="text-lg font-serif text-luxury-forest dark:text-luxury-gold hover:underline">+92 300 1234567</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- Hero Section with depth parallax -->
+    <section id="hero" class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+      <!-- Background Layers for true parallax depth -->
+      <div class="absolute inset-0 w-full h-[120%] -top-[10%] select-none pointer-events-none" id="hero-parallax-container">
+        <!-- Mountain Sky layer (Static or Slowest) -->
+        <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('assets/images/hero_bg.png'); filter: brightness(0.85);" id="hero-layer-bg"></div>
+        <!-- Luxury overlay gradient: subtle dark overlay to guarantee text legibility always -->
+        <div class="absolute inset-0 bg-black/40 z-0"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-black/35 z-0"></div>
+      </div>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 max-w-5xl mx-auto px-6 text-center text-white flex flex-col items-center">
+        <!-- Luxury Floating Badge -->
+        <div class="mb-6 overflow-hidden" id="hero-badge-container">
+          <span class="inline-block border border-white/20 bg-black/30 backdrop-blur-md text-[10px] md:text-xs uppercase tracking-[0.3em] px-4 py-2 text-white font-sans font-semibold rounded-full transform translate-y-full opacity-0" id="hero-badge">
+            Riverside Luxury • Kaghan Valley
+          </span>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-light tracking-wide leading-none mb-6 text-white drop-shadow-md" id="hero-title">
+          Escape To The Heart Of Kaghan Valley
+        </h1>
+
+        <!-- Subheadline -->
+        <p class="text-sm md:text-base lg:text-lg max-w-2xl font-light tracking-wide text-white/95 leading-relaxed mb-8 opacity-0 transform translate-y-6 drop-shadow" id="hero-subtitle">
+          Luxury riverside stays, unforgettable mountain adventures, and moments that reconnect you with nature.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-6 opacity-0 transform translate-y-6" id="hero-ctas">
+          <button id="hero-book-btn" class="w-48 border border-luxury-gold bg-luxury-gold text-luxury-bgDark text-xs uppercase tracking-widest py-4 px-8 font-semibold transition-all duration-300 hover:bg-transparent hover:text-white hover:border-white focus:outline-none">
+            Book Your Escape
+          </button>
+          <a href="#about" class="w-48 border border-white/30 text-white hover:border-white text-xs uppercase tracking-widest py-4 px-8 font-semibold transition-all duration-300 hover:bg-white/10 text-center focus:outline-none">
+            Explore The Resort
+          </a>
+        </div>
+      </div>
+
+      <!-- Animated Scroll Indicator -->
+      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex flex-col items-center opacity-0 transition-opacity duration-1000 delay-1000 z-10" id="scroll-indicator">
+        <span class="text-[9px] uppercase tracking-[0.3em] text-white/70 mb-2 font-sans">Scroll to discover</span>
+        <div class="w-[1px] h-12 bg-gradient-to-b from-white/30 to-transparent relative overflow-hidden">
+          <div class="w-full h-1/2 bg-luxury-gold absolute top-0 left-0 animate-bounce"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Bela Resorts (Storytelling Section) -->
+    <section id="about" class="py-24 lg:py-32 px-6 lg:px-12 max-w-7xl mx-auto overflow-hidden">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+        
+        <!-- Large Left Image -->
+        <div class="lg:col-span-6 relative overflow-hidden group" id="about-image-container">
+          <div class="overflow-hidden aspect-[4/5] w-full">
+            <img src="./assets/images/about_resort.png" alt="Bela Resorts riverside stone architecture nestled in pines" class="w-full h-full object-cover transform scale-110 transition-transform duration-[2s] group-hover:scale-100" id="about-img">
+          </div>
+          <!-- Decorative luxury overlay frame -->
+          <div class="absolute inset-4 border border-white/20 pointer-events-none transition-all duration-500 group-hover:inset-6"></div>
+        </div>
+
+        <!-- Editorial Content Right -->
+        <div class="lg:col-span-6 flex flex-col justify-center space-y-6 lg:pl-6" id="about-text-container">
+          <span class="text-[10px] md:text-xs uppercase tracking-[0.3em] text-luxury-gold font-semibold">Immersive Storytelling</span>
+          <h2 class="text-4xl md:text-5xl font-light tracking-wide text-luxury-forest dark:text-white leading-tight">
+            Riverside Haven Where Mountain Luxury Meets Untouched Wilderness
+          </h2>
+          <div class="h-[1px] w-20 bg-luxury-gold my-4"></div>
+          <p class="text-sm md:text-base text-luxury-forest/70 dark:text-luxury-textLight/70 font-light leading-relaxed">
+            Nestled on the serene edge of the Kunhar River, outside the bustling Naran center, Bela Resorts is a sanctuary of peace designed for the discerning traveler. Here, the soothing roar of the water accompanies your mornings, and misty pine mountains form a spectacular backdrop for your adventures.
+          </p>
+          <p class="text-sm md:text-base text-luxury-forest/70 dark:text-luxury-textLight/70 font-light leading-relaxed">
+            Our property blends raw natural materials—local stone, seasoned timber, and massive glass portals—to create architecture that lives in harmony with Kaghan Valley's grand landscape.
+          </p>
+
+          <!-- Key Points Grid -->
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-6" aria-label="Resort Highlights">
+            <li class="flex items-start space-x-3">
+              <span class="text-luxury-gold mt-1 font-serif text-lg">✦</span>
+              <div>
+                <h4 class="text-sm font-semibold tracking-wider uppercase text-luxury-forest dark:text-white">Riverside Location</h4>
+                <p class="text-xs text-luxury-forest/60 dark:text-luxury-textLight/60 font-light">Direct private access to the Kunhar riverbank beach.</p>
+              </div>
+            </li>
+            <li class="flex items-start space-x-3">
+              <span class="text-luxury-gold mt-1 font-serif text-lg">✦</span>
+              <div>
+                <h4 class="text-sm font-semibold tracking-wider uppercase text-luxury-forest dark:text-white">Mountain Panoramas</h4>
+                <p class="text-xs text-luxury-forest/60 dark:text-luxury-textLight/60 font-light">Every room features stunning views of pine-forested peaks.</p>
+              </div>
+            </li>
+            <li class="flex items-start space-x-3">
+              <span class="text-luxury-gold mt-1 font-serif text-lg">✦</span>
+              <div>
+                <h4 class="text-sm font-semibold tracking-wider uppercase text-luxury-forest dark:text-white">Quiet Tranquility</h4>
+                <p class="text-xs text-luxury-forest/60 dark:text-luxury-textLight/60 font-light">Positioned away from crowds for complete privacy.</p>
+              </div>
+            </li>
+            <li class="flex items-start space-x-3">
+              <span class="text-luxury-gold mt-1 font-serif text-lg">✦</span>
+              <div>
+                <h4 class="text-sm font-semibold tracking-wider uppercase text-luxury-forest dark:text-white">Premium Hospitality</h4>
+                <p class="text-xs text-luxury-forest/60 dark:text-luxury-textLight/60 font-light">24-hour service, private dining, and custom tours.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Destination Experience ("More Than A Stay") -->
+    <section id="experiences" class="py-24 lg:py-32 bg-luxury-gray/50 dark:bg-luxury-forestDark/20 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 lg:mb-24 flex flex-col items-center">
+          <span class="text-[10px] md:text-xs uppercase tracking-[0.3em] text-luxury-gold font-semibold mb-3">Curated Journeys</span>
+          <h2 class="text-4xl md:text-5xl font-light tracking-wide text-luxury-forest dark:text-white">More Than A Stay</h2>
+          <div class="h-[1px] w-20 bg-luxury-gold my-4"></div>
+          <p class="text-sm md:text-base text-luxury-forest/70 dark:text-luxury-textLight/70 font-light">
+            Indulge in moments designed to stir the soul. From adrenaline-fueled exploration of alpine valleys to quiet evenings alongside our crackling bonfires.
+          </p>
+        </div>
+
+        <!-- Experience Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- Card 1: River Adventures -->
+          <div class="group relative overflow-hidden bg-white dark:bg-luxury-bgDark shadow-lg border border-luxury-forest/5 dark:border-luxury-gold/10 transition-all duration-500 hover:-translate-y-2">
+            <div class="overflow-hidden aspect-[4/3] w-full">
+              <img src="./assets/images/experience_river.png" alt="Rafting on the Kunhar River" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110">
+            </div>
+            <div class="p-6">
+              <h3 class="text-2xl font-serif font-light text-luxury-forest dark:text-white mb-2">River Adventures</h3>
+              <p class="text-xs md:text-sm text-luxury-forest/70 dark:text-luxury-textLight/70 font-light leading-relaxed mb-4">
+                Embark on river rafting or private boat excursions down the turquoise Kunhar River guides by certified experts.
+              </p>
+              <span class="text-xs uppercase tracking-widest text-luxury-gold font-semibold flex items-center group-hover:underline">
+                Read More <span class="ml-2 font-serif">→</span>
+              </span>
+            </div>
+            <!-- Interactive Glass Overlay -->
+            <div class="absolute inset-0 bg-luxury-forest/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+          </div>
+
+          <!-- Card 2: Fishing Experiences -->
+          <div class="group relative overflow-hidden bg-white dark:bg-luxury-bgDark shadow-lg border border-luxury-forest/5 dark:border-luxury-gold/10 transition-all duration-500 hover:-translate-y-2">
+            <div class="overflow-hidden aspect-[4/3] w-full">
+              <img src="./assets/images/experience_river.png" alt="Fly fishing in clear mountain stream Naran" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110" style="filter: hue-rotate(45deg);">
+            </div>
+            <div class="p-6">
+              <h3 class="text-2xl font-serif font-light text-luxury-forest dark:text-white mb-2">Angling & Fishing</h3>
+              <p class="text-xs md:text-sm text-luxury-forest/70 dark:text-luxury-textLight/70 font-light leading-relaxed mb-4">
+                Catch native brown and rainbow trout in crystal-clear waters. Our team arranges custom angling permits and gear.
+              </p>
+              <span class="text-xs uppercase tracking-widest text-luxury-gold font-semibold flex items-center group-hover:underline">
+                Read More <span class="ml-2 font-serif">→</span>
+              </span>
+            </div>
+            <div class="absolute inset-0 bg-luxury-forest/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+          </div>
+
+          <!-- Card 3: Mountain Exploration -->
+          <div class="group relative overflow-hidden bg-white dark:bg-luxury-bgDark shadow-lg border border-luxury-forest/5 dark:border-luxury-gold/10 transition-all duration-500 hover:-translate-y-2">
+            <div class="overflow-hidden aspect-[4/3] w-full">
+              <img src="./assets/images/attraction_sharan.png" alt="Guided hikes through alpine trails in Naran" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110">
+            </div>
+            <div class="p-6">
+              <h3 class="text-2xl font-serif font-light text-luxury-forest dark:text-white mb-2">Mountain Exploration</h3>
+              <p class="text-xs md:text-sm text-luxury-forest/70 dark:text-luxury-textLight/70 font-light leading-relaxed mb-4">
+                Guided trekking, high-altitude 4x4 safaris, and wilderness trails winding through scenic Kaghan valleys.
+              </p>
+              <span class="text-xs uppercase tracking-widest text-luxury-gold font-semibold flex items-center group-hover:underline">
+                Read More <span class="ml-2 font-serif">→</span>
+              </span>
+            </div>
+            <div class="absolute inset-0 bg-luxury-forest/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+          </div>
+
+          <!-- Card 4: Bonfire Nights -->
+          <div class="group relative overflow-hidden bg-white dark:bg-luxury-bgDark shadow-lg border border-luxury-forest/5 dark:border-luxury-gold/10 transition-all duration-500 hover:-translate-y-2">
+            <div class="overflow-hidden aspect-[4/3] w-full">
+              <img src="./assets/images/experience_bonfire.png" alt="Cozy evening bonfire with mountain backdrop" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110">
+            </div>
+            <div class="p-6">
+              <h3 class="text-2xl font-serif font-light text-luxury-forest dark:text-white mb-2">Riverside Bonfires</h3>
+              <p class="text-xs md:text-sm text-luxury-forest/70 dark:text-luxury-textLight/70 font-light leading-relaxed mb-4">
+                Gather around warmth under an ink-black sky studded with stars. Listen to stories, local music, and the river.
+              </p>
+              <span class="text-xs uppercase tracking-widest text-luxury-gold font-semibold flex items-center group-hover:underline">
+                Read More <span class="ml-2 font-serif">→</span>
+              </span>
+            </div>
+            <div class="absolute inset-0 bg-luxury-forest/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+          </div>
+
+          <!-- Card 5: Family Getaways -->
+          <div class="group relative overflow-hidden bg-white dark:bg-luxury-bgDark shadow-lg border border-luxury-forest/5 dark:border-luxury-gold/10 transition-all duration-500 hover:-translate-y-2">
+            <div class="overflow-hidden aspect-[4/3] w-full">
+              <img src="./assets/images/room_family.png" alt="Spacious rooms for family getaways Naran" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110">
+            </div>
+            <div class="p-6">
+              <h3 class="text-2xl font-serif font-light text-luxury-forest dark:text-white mb-2">Family Escapes</h3>
+              <p class="text-xs md:text-sm text-luxury-forest/70 dark:text-luxury-textLight/70 font-light leading-relaxed mb-4">
+                Reinvent quality time together in spacious multi-bedroom family suites with dedicated children's activities.
+              </p>
+              <span class="text-xs uppercase tracking-widest text-luxury-gold font-semibold flex items-center group-hover:underline">
+                Read More <span class="ml-2 font-serif">→</span>
+              </span>
+            </div>
+            <div class="absolute inset-0 bg-luxury-forest/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+          </div>
+
+          <!-- Card 6: Scenic Escapes -->
+          <div class="group relative overflow-hidden bg-white dark:bg-luxury-bgDark shadow-lg border border-luxury-forest/5 dark:border-luxury-gold/10 transition-all duration-500 hover:-translate-y-2">
+            <div class="overflow-hidden aspect-[4/3] w-full">
+              <img src="./assets/images/attraction_saifulmalook.png" alt="Stunning view of Saif-ul-Malook lake Naran" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110">
+            </div>
+            <div class="p-6">
+              <h3 class="text-2xl font-serif font-light text-luxury-forest dark:text-white mb-2">Scenic Safaris</h3>
+              <p class="text-xs md:text-sm text-luxury-forest/70 dark:text-luxury-textLight/70 font-light leading-relaxed mb-4">
+                Breathtaking drives up to Babusar Top, Lalazar, and picnic excursions to the legendary Saif-ul-Malook Lake.
+              </p>
+              <span class="text-xs uppercase tracking-widest text-luxury-gold font-semibold flex items-center group-hover:underline">
+                Read More <span class="ml-2 font-serif">→</span>
+              </span>
+            </div>
+            <div class="absolute inset-0 bg-luxury-forest/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Parallax Journey Section (Luxury Travel Documentary Mode) -->
+    <section id="journey" class="relative bg-luxury-bgDark text-white overflow-hidden py-0">
+      <!-- Full-screen layout that dynamically anchors with ScrollTrigger -->
+      <div class="w-full h-screen relative flex items-center justify-center overflow-hidden" id="js-journey-pin">
+        
+        <!-- Parallax Background Images (Crossfading) -->
+        <div class="absolute inset-0 w-full h-full select-none pointer-events-none">
+          <div class="absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-100" style="background-image: url('assets/images/about_resort.png'); filter: brightness(0.45);" id="journey-bg-1"></div>
+          <div class="absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0" style="background-image: url('assets/images/room_riverview.png'); filter: brightness(0.45);" id="journey-bg-2"></div>
+          <div class="absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0" style="background-image: url('assets/images/attraction_sharan.png'); filter: brightness(0.45);" id="journey-bg-3"></div>
+          <div class="absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0" style="background-image: url('assets/images/experience_river.png'); filter: brightness(0.45);" id="journey-bg-4"></div>
+          <div class="absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0" style="background-image: url('assets/images/resort_sunset.png'); filter: brightness(0.45);" id="journey-bg-5"></div>
+          <!-- Dark Luxury Gradient Mask -->
+          <div class="absolute inset-0 bg-gradient-to-t from-luxury-bgDark via-transparent to-luxury-bgDark/80"></div>
+        </div>
+
+        <!-- Parallax Text & Progress Indicator -->
+        <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+          
+          <!-- Stage indicator -->
+          <div class="mb-4 text-xs tracking-[0.4em] uppercase text-luxury-gold font-sans font-semibold">
+            Stage <span id="journey-index">01</span> / 05
+          </div>
+
+          <!-- Document Text Container -->
+          <div class="h-48 flex items-center justify-center">
+            <div id="journey-text-box" class="transition-all duration-700 transform translate-y-0 opacity-100">
+              <h3 class="text-4xl md:text-5xl font-serif font-light mb-4 text-white" id="journey-heading">I. The Arrival</h3>
+              <p class="text-sm md:text-base text-luxury-textLight/70 font-light max-w-xl mx-auto leading-relaxed" id="journey-desc">
+                Leave the noise of the world behind as you winding up Naran's pine pass and pull into a private sanctuary on the banks of Kunhar.
+              </p>
+            </div>
+          </div>
+
+          <!-- Horizontal Documentary Progress Bar -->
+          <div class="mt-8 max-w-xs mx-auto h-[1px] bg-white/20 relative">
+            <div class="h-full bg-luxury-gold absolute top-0 left-0 transition-all duration-[1s]" style="width: 20%;" id="journey-progress-bar"></div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Accommodation Showcase (Premium Rooms Grid with 3D Tilt) -->
+    <section id="rooms" class="py-24 lg:py-32 px-6 lg:px-12 max-w-7xl mx-auto overflow-hidden">
+      
+      <!-- Section Title -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 lg:mb-24">
+        <div class="max-w-2xl">
+          <span class="text-[10px] md:text-xs uppercase tracking-[0.3em] text-luxury-gold font-semibold mb-3">Sanctuaries of Peace</span>
+          <h2 class="text-4xl md:text-5xl font-light tracking-wide text-luxury-forest dark:text-white leading-tight">Luxury Accommodations</h2>
+          <div class="h-[1px] w-20 bg-luxury-gold my-4"></div>
+          <p class="text-sm md:text-base text-luxury-forest/70 dark:text-luxury-textLight/70 font-light">
+            Each suite features sweeping glass portals opening to private wooden balconies with raw, direct views of the Naran valley and rushing waters.
+          </p>
+        </div>
+        <div class="mt-6 md:mt-0">
+          <a href="#booking" class="text-xs uppercase tracking-widest text-luxury-gold font-semibold border-b border-luxury-gold pb-1 hover:text-luxury-forest dark:hover:text-white hover:border-luxury-forest dark:hover:border-white transition-colors">
+            View All Room Rates
+          </a>
+        </div>
+      </div>
+
+      <!-- Room Cards Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <!-- Room 1: Deluxe Room -->
+        <div class="card-tilt-container cursor-pointer group" data-room-type="deluxe">
+          <div class="card-tilt-inner relative overflow-hidden bg-white dark:bg-luxury-bgDark border border-luxury-forest/5 dark:border-luxury-gold/10">
+            <!-- Image Area -->
+            <div class="overflow-hidden aspect-[4/5] relative w-full">
+              <img src="./assets/images/room_deluxe.png" alt="Deluxe Room at Bela Resorts" class="w-full h-full object-cover transform transition-transform duration-[1.5s] group-hover:scale-105">
+              <!-- Dark gradient mask over top -->
+              <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-60"></div>
+              <!-- Floating Price Badge -->
+              <div class="absolute top-6 right-6 bg-luxury-bgDark/80 dark:bg-luxury-gold/90 text-white dark:text-luxury-bgDark text-xs uppercase tracking-wider py-2 px-4 backdrop-blur-sm">
+                From $150 / Night
+              </div>
+            </div>
+            <!-- Details -->
+            <div class="p-6 relative">
+              <h3 class="text-3xl font-serif font-light text-luxury-forest dark:text-white mb-2">Deluxe Room</h3>
+              <p class="text-xs text-luxury-forest/50 dark:text-luxury-textLight/50 uppercase tracking-widest mb-4">Mountain View • 2 Guests • 350 sq ft</p>
+              
+              <div class="border-t border-luxury-forest/5 dark:border-luxury-gold/10 pt-4 flex justify-between items-center">
+                <span class="text-xs text-luxury-forest/70 dark:text-luxury-textLight/70 font-light">Balcony, King Bed, Free Wi-Fi</span>
+                <span class="text-xs uppercase tracking-widest text-luxury-gold font-semibold group-hover:underline">Book Suite</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room 2: River View Room -->
+        <div class="card-tilt-container cursor-pointer group" data-room-type="riverview">
+          <div class="card-tilt-inner relative overflow-hidden bg-white dark:bg-luxury-bgDark border border-luxury-forest/5 dark:border-luxury-gold/10">
+            <div class="overflow-hidden aspect-[4/5] relative w-full">
+              <img src="./assets/images/room_riverview.png" alt="River View Room at Bela Resorts" class="w-full h-full object-cover transform transition-transform duration-[1.5s] group-hover:scale-105">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-60"></div>
+              <div class="absolute top-6 right-6 bg-luxury-bgDark/80 dark:bg-luxury-gold/90 text-white dark:text-luxury-bgDark text-xs uppercase tracking-wider py-2 px-4 backdrop-blur-sm">
+                From $190 / Night
+              </div>
+            </div>
+            <div class="p-6 relative">
+              <h3 class="text-3xl font-serif font-light text-luxury-forest dark:text-white mb-2">River View Suite</h3>
+              <p class="text-xs text-luxury-forest/50 dark:text-luxury-textLight/50 uppercase tracking-widest mb-4">Direct River Balcony • 2 Guests • 420 sq ft</p>
+              
+              <div class="border-t border-luxury-forest/5 dark:border-luxury-gold/10 pt-4 flex justify-between items-center">
+                <span class="text-xs text-luxury-forest/70 dark:text-luxury-textLight/70 font-light">Riverside Deck, King Bed, Bathtub</span>
+                <span class="text-xs uppercase tracking-widest text-luxury-gold font-semibold group-hover:underline">Book Suite</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room 3: Family Room -->
+        <div class="card-tilt-container cursor-pointer group" data-room-type="family">
+          <div class="card-tilt-inner relative overflow-hidden bg-white dark:bg-luxury-bgDark border border-luxury-forest/5 dark:border-luxury-gold/10">
+            <div class="overflow-hidden aspect-[4/5] relative w-full">
+              <img src="./assets/images/room_family.png" alt="Family Suite at Bela Resorts" class="w-full h-full object-cover transform transition-transform duration-[1.5s] group-hover:scale-105">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-60"></div>
+              <div class="absolute top-6 right-6 bg-luxury-bgDark/80 dark:bg-luxury-gold/90 text-white dark:text-luxury-bgDark text-xs uppercase tracking-wider py-2 px-4 backdrop-blur-sm">
+                From $260 / Night
+              </div>
+            </div>
+            <div class="p-6 relative">
+              <h3 class="text-3xl font-serif font-light text-luxury-forest dark:text-white mb-2">Family Grand Suite</h3>
+              <p class="text-xs text-luxury-forest/50 dark:text-luxury-textLight/50 uppercase tracking-widest mb-4">Panoramic View • 4 Guests • 680 sq ft</p>
+              
+              <div class="border-t border-luxury-forest/5 dark:border-luxury-gold/10 pt-4 flex justify-between items-center">
+                <span class="text-xs text-luxury-forest/70 dark:text-luxury-textLight/70 font-light">2 Queen Beds, Stone Fireplace, Lounge</span>
+                <span class="text-xs uppercase tracking-widest text-luxury-gold font-semibold group-hover:underline">Book Suite</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Interactive Riverside Experience (Emotional Centerpiece) -->
+    <section class="water-reflection py-32 lg:py-48 flex items-center justify-center overflow-hidden">
+      <!-- Water bubbles container (populated by JS for floating effects) -->
+      <div id="river-bubble-container" class="absolute inset-0 pointer-events-none select-none"></div>
+
+      <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+        <span class="text-[10px] md:text-xs uppercase tracking-[0.4em] text-luxury-river dark:text-luxury-gold font-semibold mb-3 block">Sensory Soundscape</span>
+        
+        <h2 class="text-4xl md:text-6xl lg:text-7xl font-serif font-light tracking-wide leading-tight text-luxury-forest dark:text-white mb-6">
+          Wake Up To The Sound Of The River
+        </h2>
+        
+        <p class="text-sm md:text-base lg:text-lg text-luxury-forest/80 dark:text-luxury-textLight/80 max-w-2xl mx-auto font-light leading-relaxed mb-8">
+          The Kunhar River is more than a view; it is a live symphony. Switch on our interactive ambient track to listen to the exact, calming rush of the riverbank recorded right in front of our cottages.
+        </p>
+
+        <!-- Floating audio switch -->
+        <button id="riverside-play-btn" class="group relative inline-flex items-center justify-center space-x-3 bg-luxury-forest text-white dark:bg-luxury-gold dark:text-luxury-bgDark rounded-full px-8 py-4 uppercase tracking-widest text-xs font-semibold shadow-lg hover:scale-105 hover:shadow-luxury-gold/20 transition-all duration-300">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 20 20">
+            <!-- Play Arrow -->
+            <path id="btn-play-path" d="M6.3 2.841A1.5 1.5 0 004 4.11v11.78a1.5 1.5 0 002.3 1.269l9.324-5.89a1.5 1.5 0 000-2.538L6.3 2.84z" />
+            <!-- Pause bars -->
+            <path id="btn-pause-path" class="hidden" d="M5 4h3v12H5V4zm7 0h3v12h-3V4z" />
+          </svg>
+          <span id="riverside-btn-text">Listen To The River</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Experiences Bento Grid Layout -->
+    <section class="py-24 lg:py-32 bg-luxury-gray/30 dark:bg-luxury-forestDark/10 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        
+        <!-- Header -->
+        <div class="max-w-3xl mb-16 lg:mb-24">
+          <span class="text-[10px] md:text-xs uppercase tracking-[0.3em] text-luxury-gold font-semibold mb-3 block">Resort Life</span>
+          <h2 class="text-4xl md:text-5xl font-light tracking-wide text-luxury-forest dark:text-white leading-tight">Curated Experiences Bento</h2>
+          <div class="h-[1px] w-20 bg-luxury-gold my-4"></div>
+        </div>
+
+        <!-- Bento Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-4 grid-rows-none md:grid-rows-3 gap-6 h-auto md:h-[680px]" id="js-bento-grid">
+          
+          <!-- Tile 1: Trout Fishing (Big portrait) -->
+          <div class="h-96 md:h-full md:col-span-2 md:row-span-2 relative overflow-hidden group shadow-lg border border-luxury-forest/5 dark:border-luxury-gold/10">
+            <img src="./assets/images/experience_river.png" alt="Fishing on Kunhar River" class="absolute inset-0 w-full h-full object-cover transform scale-105 transition-transform duration-[2s] group-hover:scale-100">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6">
+              <span class="text-[9px] uppercase tracking-widest text-luxury-gold font-sans font-semibold mb-1 block">Wilderness sport</span>
+              <h3 class="text-3xl font-serif text-white font-light mb-2">Trout Fly Fishing</h3>
+              <p class="text-xs text-white/70 font-light leading-relaxed max-w-sm">Learn fly casting techniques on the banks of Kunhar from master anglers.</p>
+            </div>
+          </div>
+
+          <!-- Tile 2: Nature Walk (Square) -->
+          <div class="h-64 md:h-full md:col-span-2 md:row-span-1 relative overflow-hidden group shadow-lg border border-luxury-forest/5 dark:border-luxury-gold/10">
+            <img src="./assets/images/attraction_sharan.png" alt="Nature Walk trails in Naran" class="absolute inset-0 w-full h-full object-cover transform scale-105 transition-transform duration-[2s] group-hover:scale-100">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6">
+              <span class="text-[9px] uppercase tracking-widest text-luxury-gold font-sans font-semibold mb-1 block">Nature Walk</span>
+              <h3 class="text-2xl font-serif text-white font-light mb-1">Misty Pine Forest Trails</h3>
+              <p class="text-xs text-white/70 font-light">Morning walks breathing in clean, mountain forest oxygen.</p>
+            </div>
+          </div>
+
+          <!-- Tile 3: Photography Tour (Landscape wide) -->
+          <div class="h-80 md:h-full md:col-span-1 md:row-span-2 relative overflow-hidden group shadow-lg border border-luxury-forest/5 dark:border-luxury-gold/10">
+            <img src="./assets/images/attraction_saifulmalook.png" alt="Photography tours Saif ul Malook" class="absolute inset-0 w-full h-full object-cover transform scale-105 transition-transform duration-[2s] group-hover:scale-100">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6">
+              <span class="text-[9px] uppercase tracking-widest text-luxury-gold font-sans font-semibold mb-1 block">Visual storytelling</span>
+              <h3 class="text-2xl font-serif text-white font-light mb-1">Scenic Photography</h3>
+              <p class="text-xs text-white/70 font-light">Capture Naran's breathtaking reflections at Saif-ul-Malook lake.</p>
+            </div>
+          </div>
+
+          <!-- Tile 4: Family Activities (Horizontal small) -->
+          <div class="h-64 md:h-full md:col-span-1 md:row-span-1 relative overflow-hidden group shadow-lg border border-luxury-forest/5 dark:border-luxury-gold/10">
+            <img src="./assets/images/room_family.png" alt="Family boardgames and warmth Naran" class="absolute inset-0 w-full h-full object-cover transform scale-105 transition-transform duration-[2s] group-hover:scale-100">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6">
+              <span class="text-[9px] uppercase tracking-widest text-luxury-gold font-sans font-semibold mb-1 block">Family bond</span>
+              <h3 class="text-xl font-serif text-white font-light mb-1">Cozy Cabin Games</h3>
+              <p class="text-xs text-white/70 font-light">Indoor fireside family activities and local Boardgames.</p>
+            </div>
+          </div>
+
+          <!-- Tile 5: Bonfire Experience (Square bottom) -->
+          <div class="h-72 md:h-full md:col-span-2 md:row-span-1 relative overflow-hidden group shadow-lg border border-luxury-forest/5 dark:border-luxury-gold/10">
+            <img src="./assets/images/experience_bonfire.png" alt="Outdoor bonfire under stars" class="absolute inset-0 w-full h-full object-cover transform scale-105 transition-transform duration-[2s] group-hover:scale-100">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 flex justify-between items-end">
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-luxury-gold font-sans font-semibold mb-1 block">Evening ritual</span>
+                <h3 class="text-2xl font-serif text-white font-light mb-1">Stargazing & S'mores</h3>
+                <p class="text-xs text-white/70 font-light">Indulge in roasted treats and folk storytelling under a crystal night sky.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tile 6: Nearby Attractions (Small square bottom) -->
+          <div class="h-64 md:h-full md:col-span-1 md:row-span-1 relative overflow-hidden group shadow-lg border border-luxury-forest/5 dark:border-luxury-gold/10">
+            <img src="./assets/images/attraction_babusar.png" alt="Babusar Top road" class="absolute inset-0 w-full h-full object-cover transform scale-105 transition-transform duration-[2s] group-hover:scale-100">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6">
+              <span class="text-[9px] uppercase tracking-widest text-luxury-gold font-sans font-semibold mb-1 block">Adventure tour</span>
+              <h3 class="text-xl font-serif text-white font-light mb-1">Babusar Heights</h3>
+              <p class="text-xs text-white/70 font-light">Scenic day drives up to the snowy Babusar pass peaks.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Visual Gallery (Masonry with lightbox and filters) -->
+    <section id="gallery" class="py-24 lg:py-32 max-w-7xl mx-auto px-6 lg:px-12 overflow-hidden">
+      
+      <!-- Gallery Header -->
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-[10px] md:text-xs uppercase tracking-[0.3em] text-luxury-gold font-semibold mb-3 block">Resort Lens</span>
+        <h2 class="text-4xl md:text-5xl font-light tracking-wide text-luxury-forest dark:text-white">The Gallery Experience</h2>
+        <div class="h-[1px] w-20 bg-luxury-gold my-4 mx-auto"></div>
+      </div>
+
+      <!-- Categories Filter Buttons -->
+      <div class="flex flex-wrap items-center justify-center space-x-2 md:space-x-4 mb-12 border-b border-luxury-forest/5 dark:border-luxury-gold/10 pb-6" id="gallery-filters" role="tablist" aria-label="Gallery Categories">
+        <button class="gallery-filter-btn active text-xs uppercase tracking-widest font-semibold px-4 py-2 text-luxury-gold border-b-2 border-luxury-gold focus:outline-none" data-filter="all" role="tab" aria-selected="true">All Moments</button>
+        <button class="gallery-filter-btn text-xs uppercase tracking-widest font-semibold px-4 py-2 text-luxury-forest/55 dark:text-luxury-textLight/50 hover:text-luxury-gold border-b-2 border-transparent focus:outline-none" data-filter="resort" role="tab" aria-selected="false">Resort</button>
+        <button class="gallery-filter-btn text-xs uppercase tracking-widest font-semibold px-4 py-2 text-luxury-forest/55 dark:text-luxury-textLight/50 hover:text-luxury-gold border-b-2 border-transparent focus:outline-none" data-filter="rooms" role="tab" aria-selected="false">Rooms</button>
+        <button class="gallery-filter-btn text-xs uppercase tracking-widest font-semibold px-4 py-2 text-luxury-forest/55 dark:text-luxury-textLight/50 hover:text-luxury-gold border-b-2 border-transparent focus:outline-none" data-filter="nature" role="tab" aria-selected="false">Nature</button>
+        <button class="gallery-filter-btn text-xs uppercase tracking-widest font-semibold px-4 py-2 text-luxury-forest/55 dark:text-luxury-textLight/50 hover:text-luxury-gold border-b-2 border-transparent focus:outline-none" data-filter="river" role="tab" aria-selected="false">River</button>
+        <button class="gallery-filter-btn text-xs uppercase tracking-widest font-semibold px-4 py-2 text-luxury-forest/55 dark:text-luxury-textLight/50 hover:text-luxury-gold border-b-2 border-transparent focus:outline-none" data-filter="adventures" role="tab" aria-selected="false">Adventures</button>
+      </div>
+
+      <!-- Masonry Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery-grid">
+        
+        <!-- Image 1 -->
+        <div class="gallery-item group relative cursor-pointer overflow-hidden aspect-[3/4]" data-category="resort">
+          <img src="./assets/images/about_resort.png" alt="Bela resort rustic stone building" class="w-full h-full object-cover transform transition-transform duration-1000 group-hover:scale-105" loading="lazy">
+          <div class="absolute inset-0 bg-black/35 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+            <span class="text-white text-xs uppercase tracking-widest border border-white/40 py-2 px-4">View Scene</span>
+          </div>
+        </div>
+
+        <!-- Image 2 -->
+        <div class="gallery-item group relative cursor-pointer overflow-hidden aspect-[4/3]" data-category="rooms">
+          <img src="./assets/images/room_deluxe.png" alt="Deluxe wood suite interior" class="w-full h-full object-cover transform transition-transform duration-1000 group-hover:scale-105" loading="lazy">
+          <div class="absolute inset-0 bg-black/35 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+            <span class="text-white text-xs uppercase tracking-widest border border-white/40 py-2 px-4">View Scene</span>
+          </div>
+        </div>
+
+        <!-- Image 3 -->
+        <div class="gallery-item group relative cursor-pointer overflow-hidden aspect-[1/1]" data-category="nature">
+          <img src="./assets/images/attraction_sharan.png" alt="Misty Naran pine forests" class="w-full h-full object-cover transform transition-transform duration-1000 group-hover:scale-105" loading="lazy">
+          <div class="absolute inset-0 bg-black/35 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+            <span class="text-white text-xs uppercase tracking-widest border border-white/40 py-2 px-4">View Scene</span>
+          </div>
+        </div>
+
+        <!-- Image 4 -->
+        <div class="gallery-item group relative cursor-pointer overflow-hidden aspect-[4/5]" data-category="river">
+          <img src="./assets/images/experience_river.png" alt="Turquoise rapid flow Kunhar River" class="w-full h-full object-cover transform transition-transform duration-1000 group-hover:scale-105" loading="lazy">
+          <div class="absolute inset-0 bg-black/35 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+            <span class="text-white text-xs uppercase tracking-widest border border-white/40 py-2 px-4">View Scene</span>
+          </div>
+        </div>
+
+        <!-- Image 5 -->
+        <div class="gallery-item group relative cursor-pointer overflow-hidden aspect-[4/3]" data-category="adventures">
+          <img src="./assets/images/attraction_saifulmalook.png" alt="Lake Saif ul Malook deep reflections" class="w-full h-full object-cover transform transition-transform duration-1000 group-hover:scale-105" loading="lazy">
+          <div class="absolute inset-0 bg-black/35 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+            <span class="text-white text-xs uppercase tracking-widest border border-white/40 py-2 px-4">View Scene</span>
+          </div>
+        </div>
+
+        <!-- Image 6 -->
+        <div class="gallery-item group relative cursor-pointer overflow-hidden aspect-[3/4]" data-category="rooms">
+          <img src="./assets/images/room_riverview.png" alt="Balcony view Kunhar Naran" class="w-full h-full object-cover transform transition-transform duration-1000 group-hover:scale-105" loading="lazy">
+          <div class="absolute inset-0 bg-black/35 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+            <span class="text-white text-xs uppercase tracking-widest border border-white/40 py-2 px-4">View Scene</span>
+          </div>
+        </div>
+
+        <!-- Image 7 -->
+        <div class="gallery-item group relative cursor-pointer overflow-hidden aspect-[4/3]" data-category="resort">
+          <img src="./assets/images/resort_sunset.png" alt="Resort sunset glows Naran" class="w-full h-full object-cover transform transition-transform duration-1000 group-hover:scale-105" loading="lazy">
+          <div class="absolute inset-0 bg-black/35 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+            <span class="text-white text-xs uppercase tracking-widest border border-white/40 py-2 px-4">View Scene</span>
+          </div>
+        </div>
+
+        <!-- Image 8 -->
+        <div class="gallery-item group relative cursor-pointer overflow-hidden aspect-[4/5]" data-category="nature">
+          <img src="./assets/images/attraction_babusar.png" alt="Babusar Top pass landscape Naran" class="w-full h-full object-cover transform transition-transform duration-1000 group-hover:scale-105" loading="lazy">
+          <div class="absolute inset-0 bg-black/35 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+            <span class="text-white text-xs uppercase tracking-widest border border-white/40 py-2 px-4">View Scene</span>
+          </div>
+        </div>
+
+        <!-- Image 9 -->
+        <div class="gallery-item group relative cursor-pointer overflow-hidden aspect-[1/1]" data-category="adventures">
+          <img src="./assets/images/experience_bonfire.png" alt="Night campfire in pine woods Naran" class="w-full h-full object-cover transform transition-transform duration-1000 group-hover:scale-105" loading="lazy">
+          <div class="absolute inset-0 bg-black/35 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+            <span class="text-white text-xs uppercase tracking-widest border border-white/40 py-2 px-4">View Scene</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Lightbox Modal Container -->
+      <div id="gallery-lightbox" class="fixed inset-0 bg-black/95 z-50 flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-500">
+        <button id="lightbox-close" class="absolute top-8 right-8 text-white hover:text-luxury-gold focus:outline-none" aria-label="Close Lightbox">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+        <button id="lightbox-prev" class="absolute left-6 text-white hover:text-luxury-gold focus:outline-none" aria-label="Previous Image">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+        </button>
+        <div class="max-w-[85%] max-h-[85%] overflow-hidden flex flex-col items-center">
+          <img id="lightbox-img" src="" alt="Resort visual full size" class="max-w-full max-h-[75vh] object-contain border border-white/10 shadow-2xl">
+          <p id="lightbox-caption" class="text-white/80 font-serif font-light text-center mt-6 text-sm tracking-wide"></p>
+        </div>
+        <button id="lightbox-next" class="absolute right-6 text-white hover:text-luxury-gold focus:outline-none" aria-label="Next Image">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+
+    </section>
+
+    <!-- Premium Testimonials Cursor Slider -->
+    <section class="py-24 lg:py-32 bg-luxury-gray/50 dark:bg-luxury-forestDark/25 overflow-hidden relative">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+        
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span class="text-[10px] md:text-xs uppercase tracking-[0.3em] text-luxury-gold font-semibold mb-3 block">Guest Stories</span>
+          <h2 class="text-4xl md:text-5xl font-light tracking-wide text-luxury-forest dark:text-white">What Our Guests Say</h2>
+          <div class="h-[1px] w-20 bg-luxury-gold my-4 mx-auto"></div>
+        </div>
+
+        <!-- Slider Track wrapper -->
+        <div class="relative overflow-hidden cursor-grab active:cursor-grabbing px-4 py-8" id="testimonials-slider-container">
+          <div class="flex space-x-8 transition-transform duration-500 ease-out" id="testimonials-track" style="transform: translateX(0px);">
+            
+            <!-- Card 1 -->
+            <div class="flex-shrink-0 w-[300px] md:w-[450px] p-8 md:p-12 bg-white dark:bg-luxury-bgDark shadow-xl border border-luxury-forest/5 dark:border-luxury-gold/10 glass-card">
+              <div class="flex items-center space-x-1 mb-6">
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+              </div>
+              <p class="text-sm md:text-base font-serif italic font-light text-luxury-forest/80 dark:text-luxury-textLight/80 leading-relaxed mb-8">
+                "An absolute dream of a resort. Having private coffee on our balcony looking out onto the fast-flowing Kunhar River was magical. The wood fires at night made the cold Naran air feel so cozy."
+              </p>
+              <div class="flex items-center space-x-4 border-t border-luxury-forest/5 dark:border-luxury-gold/10 pt-6">
+                <div class="w-12 h-12 rounded-full bg-cover bg-center" style="background-image: url('assets/images/room_deluxe.png');"></div>
+                <div>
+                  <h4 class="text-sm font-semibold tracking-wider uppercase text-luxury-forest dark:text-white">Ayesha Khan</h4>
+                  <p class="text-xs text-luxury-forest/50 dark:text-luxury-textLight/50">Stayed in River View Suite • Islamabad</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="flex-shrink-0 w-[300px] md:w-[450px] p-8 md:p-12 bg-white dark:bg-luxury-bgDark shadow-xl border border-luxury-forest/5 dark:border-luxury-gold/10 glass-card">
+              <div class="flex items-center space-x-1 mb-6">
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+              </div>
+              <p class="text-sm md:text-base font-serif italic font-light text-luxury-forest/80 dark:text-luxury-textLight/80 leading-relaxed mb-8">
+                "We booked the Family Grand Suite for a weekend getaway. The kids loved the fishing excursions and the marshmallows by the bonfire at night. The service was absolute 5-star standard."
+              </p>
+              <div class="flex items-center space-x-4 border-t border-luxury-forest/5 dark:border-luxury-gold/10 pt-6">
+                <div class="w-12 h-12 rounded-full bg-cover bg-center" style="background-image: url('assets/images/room_family.png');"></div>
+                <div>
+                  <h4 class="text-sm font-semibold tracking-wider uppercase text-luxury-forest dark:text-white">Zayn Malik</h4>
+                  <p class="text-xs text-luxury-forest/50 dark:text-luxury-textLight/50">Stayed in Family Suite • Lahore</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="flex-shrink-0 w-[300px] md:w-[450px] p-8 md:p-12 bg-white dark:bg-luxury-bgDark shadow-xl border border-luxury-forest/5 dark:border-luxury-gold/10 glass-card">
+              <div class="flex items-center space-x-1 mb-6">
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+              </div>
+              <p class="text-sm md:text-base font-serif italic font-light text-luxury-forest/80 dark:text-luxury-textLight/80 leading-relaxed mb-8">
+                "Bela Resorts offers an off-grid sanctuary feel with high-end modern amenities. We explored Babusar and Saif-ul-Malook during the day and retired to the luxury of our heated rooms."
+              </p>
+              <div class="flex items-center space-x-4 border-t border-luxury-forest/5 dark:border-luxury-gold/10 pt-6">
+                <div class="w-12 h-12 rounded-full bg-cover bg-center" style="background-image: url('assets/images/resort_sunset.png');"></div>
+                <div>
+                  <h4 class="text-sm font-semibold tracking-wider uppercase text-luxury-forest dark:text-white">Dr. Sarah Ahmad</h4>
+                  <p class="text-xs text-luxury-forest/50 dark:text-luxury-textLight/50">Stayed in Deluxe Room • Karachi</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="flex-shrink-0 w-[300px] md:w-[450px] p-8 md:p-12 bg-white dark:bg-luxury-bgDark shadow-xl border border-luxury-forest/5 dark:border-luxury-gold/10 glass-card">
+              <div class="flex items-center space-x-1 mb-6">
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+                <span class="text-luxury-gold text-lg">★</span>
+              </div>
+              <p class="text-sm md:text-base font-serif italic font-light text-luxury-forest/80 dark:text-luxury-textLight/80 leading-relaxed mb-8">
+                "The food at their riverside diner is superb. Highly recommend the grilled local trout! Bela Resorts represents the absolute peak of adventure tourism and luxury hospitality in Pakistan."
+              </p>
+              <div class="flex items-center space-x-4 border-t border-luxury-forest/5 dark:border-luxury-gold/10 pt-6">
+                <div class="w-12 h-12 rounded-full bg-cover bg-center" style="background-image: url('assets/images/experience_river.png');"></div>
+                <div>
+                  <h4 class="text-sm font-semibold tracking-wider uppercase text-luxury-forest dark:text-white">Osman Butt</h4>
+                  <p class="text-xs text-luxury-forest/50 dark:text-luxury-textLight/50">Stayed in River View Suite • Peshawar</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Slider Navigation indicators -->
+        <div class="flex items-center justify-center space-x-4 mt-8">
+          <button id="slider-prev" class="w-10 h-10 border border-luxury-forest/15 dark:border-luxury-gold/20 flex items-center justify-center text-luxury-forest dark:text-luxury-gold hover:border-luxury-gold hover:text-luxury-gold transition-colors focus:outline-none" aria-label="Previous Testimonial">←</button>
+          <span class="text-[10px] tracking-widest font-sans text-luxury-forest/60 dark:text-luxury-textLight/50 font-semibold" id="slider-page-idx">01 / 02</span>
+          <button id="slider-next" class="w-10 h-10 border border-luxury-forest/15 dark:border-luxury-gold/20 flex items-center justify-center text-luxury-forest dark:text-luxury-gold hover:border-luxury-gold hover:text-luxury-gold transition-colors focus:outline-none">→</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Nearby Attractions Section with interactive markers -->
+    <section id="attractions" class="py-24 lg:py-32 max-w-7xl mx-auto px-6 lg:px-12 overflow-hidden">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
+        
+        <!-- Text Content Column -->
+        <div class="lg:col-span-5 flex flex-col justify-center space-y-6">
+          <span class="text-[10px] md:text-xs uppercase tracking-[0.3em] text-luxury-gold font-semibold">Explore Kaghan Valley</span>
+          <h2 class="text-4xl md:text-5xl font-light tracking-wide text-luxury-forest dark:text-white leading-tight">Nearby Wonders</h2>
+          <div class="h-[1px] w-20 bg-luxury-gold my-4"></div>
+          <p class="text-sm md:text-base text-luxury-forest/70 dark:text-luxury-textLight/70 font-light leading-relaxed">
+            Our resort is strategically placed to serve as your gateway to the alpine wonders of northern Pakistan. Hover over the landmarks in our interactive map to discover legendary sights.
+          </p>
+
+          <!-- Dynamic Active Info Box -->
+          <div id="attraction-infobox" class="p-6 bg-luxury-gray dark:bg-luxury-forestDark/20 border border-luxury-forest/10 dark:border-luxury-gold/20 transition-all duration-500">
+            <h3 class="text-2xl font-serif text-luxury-forest dark:text-luxury-gold mb-2" id="info-title">Lake Saif-ul-Malook</h3>
+            <p class="text-xs text-luxury-forest/60 dark:text-luxury-textLight/50 uppercase tracking-widest mb-3" id="info-meta">Elevation: 10,578 ft • Distance: 9 km</p>
+            <p class="text-xs md:text-sm text-luxury-forest/70 dark:text-luxury-textLight/70 font-light leading-relaxed" id="info-desc">
+              A legendary emerald green lake reflecting the majestic Malika Parbat peak. Accessible via a thrilling jeep safari.
+            </p>
+          </div>
+        </div>
+
+        <!-- Interactive Map Column -->
+        <div class="lg:col-span-7 relative flex items-center justify-center">
+          <div class="w-full aspect-[4/3] bg-luxury-stone/30 dark:bg-luxury-forestDark/30 border border-luxury-forest/10 dark:border-luxury-gold/20 relative overflow-hidden" id="js-interactive-map-frame">
+            <!-- Grid design system overlay (looks like high-end blueprint/tactical map) -->
+            <div class="absolute inset-0 bg-[linear-gradient(rgba(26,58,43,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(26,58,43,0.02)_1px,transparent_1px)] dark:bg-[linear-gradient(rgba(212,175,55,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(212,175,55,0.04)_1px,transparent_1px)] bg-[size:40px_40px]"></div>
+            
+            <!-- Contour/Topography lines (represented as glowing paths) -->
+            <div class="absolute w-64 h-64 border border-luxury-gold/5 dark:border-luxury-gold/10 rounded-full top-[10%] left-[5%] pointer-events-none scale-150 animate-pulse-subtle"></div>
+            <div class="absolute w-96 h-96 border border-luxury-forest/5 dark:border-luxury-gold/5 rounded-full top-[30%] left-[20%] pointer-events-none"></div>
+
+            <!-- Valley/River flow line representation -->
+            <svg class="absolute inset-0 w-full h-full stroke-current text-luxury-river/25 dark:text-luxury-gold/10 fill-none pointer-events-none" viewBox="0 0 500 400" stroke-width="2">
+              <path d="M 50,0 Q 200,150 250,200 T 450,400" />
+              <path d="M 30,0 Q 180,150 230,200 T 430,400" stroke-dasharray="4 4" />
+            </svg>
+
+            <!-- Map Markers -->
+            <!-- Marker 1: Saif-ul-Malook -->
+            <button class="map-marker active absolute top-[25%] left-[65%] group focus:outline-none" data-attraction="saifulmalook" aria-label="Saif-ul-Malook Lake">
+              <span class="absolute inline-flex h-6 w-6 rounded-full bg-luxury-gold/30 animate-ping"></span>
+              <span class="relative flex items-center justify-center rounded-full h-4 w-4 bg-luxury-gold text-white text-[8px] font-bold">1</span>
+              <span class="absolute left-6 top-1/2 transform -translate-y-1/2 whitespace-nowrap bg-luxury-bgDark text-white text-[9px] uppercase tracking-widest px-2 py-1 shadow pointer-events-none transition-all duration-300 opacity-0 group-hover:opacity-100">Saif-ul-Malook</span>
+            </button>
+
+            <!-- Marker 2: Babusar Top -->
+            <button class="map-marker absolute top-[15%] left-[30%] group focus:outline-none" data-attraction="babusar" aria-label="Babusar Top Pass">
+              <span class="absolute inline-flex h-6 w-6 rounded-full bg-luxury-gold/30 group-hover:animate-ping opacity-0 group-hover:opacity-100 transition-opacity"></span>
+              <span class="relative flex items-center justify-center rounded-full h-4 w-4 bg-luxury-forest dark:bg-luxury-gold text-white dark:text-luxury-bgDark text-[8px] font-bold">2</span>
+              <span class="absolute left-6 top-1/2 transform -translate-y-1/2 whitespace-nowrap bg-luxury-bgDark text-white text-[9px] uppercase tracking-widest px-2 py-1 shadow pointer-events-none transition-all duration-300 opacity-0 group-hover:opacity-100">Babusar Top</span>
+            </button>
+
+            <!-- Marker 3: Lalazar -->
+            <button class="map-marker absolute top-[45%] left-[80%] group focus:outline-none" data-attraction="lalazar" aria-label="Lalazar Meadows">
+              <span class="absolute inline-flex h-6 w-6 rounded-full bg-luxury-gold/30 group-hover:animate-ping opacity-0 group-hover:opacity-100 transition-opacity"></span>
+              <span class="relative flex items-center justify-center rounded-full h-4 w-4 bg-luxury-forest dark:bg-luxury-gold text-white dark:text-luxury-bgDark text-[8px] font-bold">3</span>
+              <span class="absolute left-6 top-1/2 transform -translate-y-1/2 whitespace-nowrap bg-luxury-bgDark text-white text-[9px] uppercase tracking-widest px-2 py-1 shadow pointer-events-none transition-all duration-300 opacity-0 group-hover:opacity-100">Lalazar Meadows</span>
+            </button>
+
+            <!-- Marker 4: Siri Paye -->
+            <button class="map-marker absolute top-[65%] left-[45%] group focus:outline-none" data-attraction="siripaye" aria-label="Siri Paye Meadows">
+              <span class="absolute inline-flex h-6 w-6 rounded-full bg-luxury-gold/30 group-hover:animate-ping opacity-0 group-hover:opacity-100 transition-opacity"></span>
+              <span class="relative flex items-center justify-center rounded-full h-4 w-4 bg-luxury-forest dark:bg-luxury-gold text-white dark:text-luxury-bgDark text-[8px] font-bold">4</span>
+              <span class="absolute left-6 top-1/2 transform -translate-y-1/2 whitespace-nowrap bg-luxury-bgDark text-white text-[9px] uppercase tracking-widest px-2 py-1 shadow pointer-events-none transition-all duration-300 opacity-0 group-hover:opacity-100">Siri Paye Meadows</span>
+            </button>
+
+            <!-- Marker 5: Sharan Forest -->
+            <button class="map-marker absolute top-[80%] left-[20%] group focus:outline-none" data-attraction="sharan" aria-label="Sharan Forest">
+              <span class="absolute inline-flex h-6 w-6 rounded-full bg-luxury-gold/30 group-hover:animate-ping opacity-0 group-hover:opacity-100 transition-opacity"></span>
+              <span class="relative flex items-center justify-center rounded-full h-4 w-4 bg-luxury-forest dark:bg-luxury-gold text-white dark:text-luxury-bgDark text-[8px] font-bold">5</span>
+              <span class="absolute left-6 top-1/2 transform -translate-y-1/2 whitespace-nowrap bg-luxury-bgDark text-white text-[9px] uppercase tracking-widest px-2 py-1 shadow pointer-events-none transition-all duration-300 opacity-0 group-hover:opacity-100">Sharan Forest</span>
+            </button>
+
+            <!-- Resort Marker (Center Anchor) -->
+            <div class="absolute top-[50%] left-[50%] transform -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+              <div class="w-6 h-6 bg-luxury-gold rounded-full flex items-center justify-center text-luxury-bgDark border-2 border-white shadow-xl">
+                🏔️
+              </div>
+              <span class="whitespace-nowrap bg-luxury-forest text-white text-[8px] uppercase tracking-widest px-2 py-1 mt-1 font-bold">Bela Resorts</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Luxury Booking Experience Panel -->
+    <section id="booking" class="py-24 lg:py-32 bg-luxury-stone/30 dark:bg-luxury-forestDark/20 overflow-hidden relative">
+      <div class="max-w-4xl mx-auto px-6 relative z-10">
+        
+        <!-- Header -->
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span class="text-[10px] md:text-xs uppercase tracking-[0.3em] text-luxury-gold font-semibold mb-3 block">Reservations</span>
+          <h2 class="text-4xl md:text-5xl font-light tracking-wide text-luxury-forest dark:text-white">Reserve Your Escape</h2>
+          <div class="h-[1px] w-20 bg-luxury-gold my-4 mx-auto"></div>
+          <p class="text-xs md:text-sm text-luxury-forest/70 dark:text-luxury-textLight/70 font-light">
+            Indulge in absolute alpine serenity. Plan your arrival and customize your retreat options down to the smallest detail.
+          </p>
+        </div>
+
+        <!-- Booking Box -->
+        <div class="bg-white dark:bg-luxury-bgDark shadow-2xl p-8 md:p-12 border border-luxury-forest/5 dark:border-luxury-gold/15 glass-card">
+          <form id="booking-form" class="space-y-8" novalidate>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              
+              <!-- Check-In Date -->
+              <div class="relative flex flex-col">
+                <label for="check-in" class="text-xs uppercase tracking-widest text-luxury-forest/70 dark:text-luxury-textLight/70 font-semibold mb-2">Check-In Arrival</label>
+                <input type="date" id="check-in" required class="w-full bg-luxury-gray/40 dark:bg-luxury-forestDark/30 border border-luxury-forest/10 dark:border-luxury-gold/20 text-luxury-forest dark:text-white px-4 py-3 text-sm focus:outline-none focus:border-luxury-gold font-sans">
+                <span class="text-[10px] text-red-500 mt-1 hidden" id="err-check-in">Please select an arrival date.</span>
+              </div>
+
+              <!-- Check-Out Date -->
+              <div class="relative flex flex-col">
+                <label for="check-out" class="text-xs uppercase tracking-widest text-luxury-forest/70 dark:text-luxury-textLight/70 font-semibold mb-2">Check-Out Departure</label>
+                <input type="date" id="check-out" required class="w-full bg-luxury-gray/40 dark:bg-luxury-forestDark/30 border border-luxury-forest/10 dark:border-luxury-gold/20 text-luxury-forest dark:text-white px-4 py-3 text-sm focus:outline-none focus:border-luxury-gold font-sans">
+                <span class="text-[10px] text-red-500 mt-1 hidden" id="err-check-out">Departure must be after arrival.</span>
+              </div>
+
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              
+              <!-- Guest Count -->
+              <div class="relative flex flex-col">
+                <label for="guests" class="text-xs uppercase tracking-widest text-luxury-forest/70 dark:text-luxury-textLight/70 font-semibold mb-2">Total Guests</label>
+                <select id="guests" class="w-full bg-luxury-gray/40 dark:bg-luxury-forestDark/30 border border-luxury-forest/10 dark:border-luxury-gold/20 text-luxury-forest dark:text-white px-4 py-3 text-sm focus:outline-none focus:border-luxury-gold font-sans">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5+ Guests</option>
+                </select>
+              </div>
+
+              <!-- Room Choice -->
+              <div class="relative flex flex-col">
+                <label for="room-select" class="text-xs uppercase tracking-widest text-luxury-forest/70 dark:text-luxury-textLight/70 font-semibold mb-2">Select Sanctuary</label>
+                <select id="room-select" class="w-full bg-luxury-gray/40 dark:bg-luxury-forestDark/30 border border-luxury-forest/10 dark:border-luxury-gold/20 text-luxury-forest dark:text-white px-4 py-3 text-sm focus:outline-none focus:border-luxury-gold font-sans">
+                  <option value="deluxe">Deluxe Room ($150/Night)</option>
+                  <option value="riverview">River View Suite ($190/Night)</option>
+                  <option value="family">Family Grand Suite ($260/Night)</option>
+                </select>
+              </div>
+
+            </div>
+
+            <!-- Form Submit CTA -->
+            <div class="text-center pt-4">
+              <button type="submit" class="w-full md:w-auto relative overflow-hidden bg-luxury-forest dark:bg-luxury-gold text-white dark:text-luxury-bgDark text-xs uppercase tracking-[0.25em] px-12 py-5 font-bold transition-all duration-300 hover:shadow-xl hover:scale-102 focus:outline-none">
+                Reserve Your Mountain Escape
+              </button>
+            </div>
+
+          </form>
+
+          <!-- Custom success feedback box -->
+          <div id="booking-success" class="hidden text-center py-6">
+            <span class="text-4xl block mb-4">🏔️</span>
+            <h3 class="text-2xl font-serif text-luxury-forest dark:text-luxury-gold mb-2">Sanctuary Reserved</h3>
+            <p class="text-xs md:text-sm text-luxury-forest/70 dark:text-luxury-textLight/70 font-light max-w-md mx-auto leading-relaxed">
+              Thank you for choosing Bela Resorts. An reservation specialist will connect with you via email/WhatsApp in the next 15 minutes to coordinate your airport transfer.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Final Conversion Section (Sunset Parallax CTA) -->
+    <section class="relative h-[80vh] w-full overflow-hidden flex items-center justify-center">
+      
+      <!-- Background Sunset Parallax -->
+      <div class="absolute inset-0 w-full h-[120%] -top-[10%] select-none pointer-events-none" id="js-sunset-container">
+        <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('assets/images/resort_sunset.png');" id="sunset-parallax-bg"></div>
+        <div class="absolute inset-0 bg-black/45"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-luxury-bgDark via-transparent to-black/35"></div>
+      </div>
+
+      <!-- Text CTA -->
+      <div class="relative z-10 max-w-4xl mx-auto px-6 text-center text-white flex flex-col items-center">
+        <span class="text-[10px] md:text-xs uppercase tracking-[0.4em] text-luxury-gold font-sans font-semibold mb-4">Aman Inspiration</span>
+        <h2 class="text-4xl md:text-6xl font-serif font-light tracking-wide leading-tight mb-4 text-white">Your Next Story Begins Here</h2>
+        <p class="text-xs md:text-base text-white/80 max-w-xl mx-auto font-light leading-relaxed mb-8">
+          Discover the beauty, tranquility, and adventure waiting at Naran's most exclusive riverside sanctuary.
+        </p>
+        <button id="js-final-cta-btn" class="border border-luxury-gold bg-luxury-gold text-luxury-bgDark text-xs uppercase tracking-widest py-4 px-10 font-bold transition-all duration-300 hover:bg-transparent hover:text-white hover:border-white focus:outline-none">
+          Book Your Stay
+        </button>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Luxury Dark Footer -->
+  <footer class="bg-luxury-bgDark text-luxury-textLight/70 py-16 border-t border-luxury-gold/10 relative overflow-hidden">
+    <!-- Subtle animated pattern texture background -->
+    <div class="absolute inset-0 bg-[radial-gradient(rgba(212,175,55,0.02)_1px,transparent_1px)] bg-[size:24px_24px] pointer-events-none opacity-40"></div>
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+      
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-16">
+        
+        <!-- Column 1: Brand Info -->
+        <div class="md:col-span-4 flex flex-col space-y-4">
+          <div class="flex items-center space-x-2">
+            <span class="text-2xl font-serif font-semibold tracking-widest text-luxury-gold">BELA</span>
+            <span class="text-xs uppercase tracking-[0.25em] text-luxury-textLight/60 font-sans border-l border-luxury-gold/30 pl-2">RESORTS</span>
+          </div>
+          <p class="text-xs text-luxury-textLight/50 font-light leading-relaxed max-w-sm">
+            An award-winning luxury destination retreat along the Kunhar River in Kaghan Valley, Naran, Pakistan. Experience mountain luxury and pristine nature.
+          </p>
+          <div class="pt-4 flex items-center space-x-4">
+            <!-- Social Media links -->
+            <a href="https://www.facebook.com/belaresorts/" target="_blank" rel="noopener noreferrer" class="text-luxury-textLight/50 hover:text-luxury-gold transition-colors" aria-label="Facebook Page">
+              <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24">
+                <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.8c4.56-.93 8-4.96 8-9.8z"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="text-luxury-textLight/50 hover:text-luxury-gold transition-colors" aria-label="Instagram Profile">
+              <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="md:col-span-3 flex flex-col space-y-4">
+          <h4 class="text-sm font-semibold tracking-wider uppercase text-white font-sans">Quick Links</h4>
+          <nav class="flex flex-col space-y-2 text-xs" aria-label="Footer Quick Links">
+            <a href="#about" class="hover:text-luxury-gold transition-colors font-light">The Resort Retreat</a>
+            <a href="#experiences" class="hover:text-luxury-gold transition-colors font-light">Curated Experiences</a>
+            <a href="#rooms" class="hover:text-luxury-gold transition-colors font-light">Luxury Rooms & Suites</a>
+            <a href="#attractions" class="hover:text-luxury-gold transition-colors font-light">Nearby Attractions Map</a>
+            <a href="#gallery" class="hover:text-luxury-gold transition-colors font-light">Visual Photo Gallery</a>
+          </nav>
+        </div>
+
+        <!-- Column 3: Contact Info -->
+        <div class="md:col-span-2 flex flex-col space-y-4">
+          <h4 class="text-sm font-semibold tracking-wider uppercase text-white font-sans">Contact Details</h4>
+          <p class="text-xs text-luxury-textLight/60 font-light leading-relaxed">
+            Kunhar River bank, Near Bypass Naran Road,<br>
+            Naran, Kaghan Valley, Pakistan
+          </p>
+          <div class="text-xs font-light">
+            <p class="mb-1">Phone: <a href="tel:+923001234567" class="hover:text-luxury-gold transition-colors">+92 300 1234567</a></p>
+            <p>Email: <a href="mailto:info@belaresorts.com" class="hover:text-luxury-gold transition-colors">info@belaresorts.com</a></p>
+          </div>
+        </div>
+
+        <!-- Column 4: Newsletter Signup -->
+        <div class="md:col-span-3 flex flex-col space-y-4">
+          <h4 class="text-sm font-semibold tracking-wider uppercase text-white font-sans">Newsletter</h4>
+          <p class="text-xs text-luxury-textLight/60 font-light leading-relaxed">
+            Subscribe to receive exclusive invitations, seasonal rates, and adventure updates.
+          </p>
+          <form class="flex" id="newsletter-form">
+            <input type="email" placeholder="Your email address" required aria-label="Email address for newsletter" class="bg-white/5 border border-white/10 text-white text-xs px-4 py-3 focus:outline-none focus:border-luxury-gold flex-grow">
+            <button type="submit" class="bg-luxury-gold text-luxury-bgDark text-xs uppercase px-4 py-3 font-semibold hover:bg-white hover:text-luxury-bgDark transition-colors">Join</button>
+          </form>
+          <span class="text-[10px] text-green-400 font-light hidden" id="newsletter-success">Thank you! Subscribed.</span>
+        </div>
+
+      </div>
+
+      <!-- Copyright Details -->
+      <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-luxury-textLight/40 font-light">
+        <p>© 2026 Bela Resorts. All Rights Reserved. Crafted for luxury nature retreats.</p>
+        <div class="flex space-x-6 mt-4 md:mt-0">
+          <a href="#" class="hover:text-luxury-gold transition-colors">Privacy Policy</a>
+          <a href="#" class="hover:text-luxury-gold transition-colors">Terms of Service</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- JS Links (Vite will handle bundling) -->
+</body>
+</html>
